@@ -31,9 +31,9 @@ Current status, decisions, and roadmap for **computorv1**.
 ## Roadmap
 - [x] Step 1: `errors.py` and `math_utils.py` (exceptions, `abs`, `gcd`, `int_pow`, `isqrt`, Newton `sqrt`, `PI`/`E` constants) + unit tests
 - [x] Step 2: `rational.py` (exact irreducible fractions + `float` fallback wrapper) + unit tests
-- [/] Step 3: `complex_num.py` (pair of real numbers + complex `sqrt`) — code done, needs `TestComplex` unit tests
-- [ ] Step 4: `polynomial.py` (`dict[int, coeff]`, reduction, degree, evaluation, derivatives) + unit tests
-- [ ] Step 5: `solver.py` (degree 0/1/2 real & complex, steps, extrema/convexity/inflection) + unit tests
+- [x] Step 3: `complex_num.py` (pair of real numbers + complex `sqrt`) + unit tests
+- [x] Step 4: `polynomial.py` (`dict[int, coeff]`, reduction, degree, evaluation, derivatives) + unit tests
+- [/] Step 5: `solver.py` (degree 0/1/2 real & complex, steps, extrema/convexity/inflection) + unit tests
 - [ ] Step 6: `lexer.py` and `parser.py` (free-form input, `pi`, `e`, `sqrt`, `i`, `X`, error handling) + unit tests
 - [ ] Step 7: `cli.py` (`argparse`, `stdin` fallback, clean formatting, flags)
 - [ ] Step 8: `plotter.py` (`tkinter.Canvas` plot window)
